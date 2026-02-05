@@ -1,5 +1,5 @@
 # 💫 About Me:
-Java/Spring Boot microservices, React frontends, and payment workflows. Also experimenting with LLMs to automate developer tasks.<br>Backend systems, event-driven architecture (Kafka/RabbitMQ), cloud-native apps, and practical GenAI tooling.<br>Production-ready LLM pipelines, observability at scale, and Kotlin-first Spring backends.<br>Kotlin for backend, GenAI architecture, and advanced Kubernetes patterns.<br>Java (8–17), Spring Boot, microservices, Kafka, AWS/GCP, CI/CD, and payment integrations.<br>I enjoy turning messy systems into clean, scalable architectures.
+Java/Spring Boot microservices, React frontends, and payment workflows. Also experimenting with LLMs to automate developer tasks.<br>Backend systems, event-driven architecture (Kafka/RabbitMQ), cloud-native apps, and practical GenAI tooling.<br>Production-ready LLM pipelines, observability at scale, and Spring backends.<br> GenAI architecture, and advanced Kubernetes patterns.<br>Java (8–17), Spring Boot, microservices, Kafka, AWS/GCP, CI/CD, and payment integrations.<br>I enjoy turning messy systems into clean, scalable architectures.
 
 
 ## 🌐 Socials:
